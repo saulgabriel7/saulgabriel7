@@ -1,51 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="Terminal header for Saul Gabriel">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 184" width="1200" height="184" role="img" aria-label="Saul Gabriel — Junior Software Engineer, Web, Mobile &amp; Desktop, Klubi, São Paulo, SP">
   <defs>
-    <clipPath id="term-clip-dark">
-      <rect x="0.5" y="0.5" width="1199" height="219" rx="12" ry="12" />
+    <style>
+      .mono { font-family: 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace; }
+      .sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+      @keyframes blink {
+        0%, 49% { opacity: 0.9; }
+        50%, 100% { opacity: 0; }
+      }
+      .cursor { animation: blink 1.2s step-end infinite; }
+    </style>
+    <clipPath id="h-clip-d">
+      <rect x="0.5" y="0.5" width="1199" height="183" rx="10" ry="10" />
     </clipPath>
   </defs>
 
-  <g clip-path="url(#term-clip-dark)">
-    <!-- Terminal body -->
-    <rect width="1200" height="220" fill="#0d1117" />
+  <g clip-path="url(#h-clip-d)">
+    <rect width="1200" height="184" fill="#09090b" />
 
-    <!-- Top title bar -->
-    <rect width="1200" height="38" fill="#161b22" />
-    <line x1="0" y1="38" x2="1200" y2="38" stroke="#30363d" stroke-width="1" />
+    <!-- Minimal chrome bar -->
+    <rect width="1200" height="36" fill="#0c0c0f" />
+    <line x1="0" y1="36.5" x2="1200" y2="36.5" stroke="#1f1f23" stroke-width="1" />
 
-    <!-- Window controls -->
-    <circle cx="22" cy="19" r="5.5" fill="#ff5f56" />
-    <circle cx="42" cy="19" r="5.5" fill="#ffbd2e" />
-    <circle cx="62" cy="19" r="5.5" fill="#27c93f" />
+    <!-- Monochrome window dots -->
+    <circle cx="22" cy="18" r="4.5" fill="#3f3f46" />
+    <circle cx="38" cy="18" r="4.5" fill="#3f3f46" />
+    <circle cx="54" cy="18" r="4.5" fill="#3f3f46" />
 
-    <!-- Window title -->
-    <text x="600" y="23" text-anchor="middle" fill="#8b949e" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="500">saulgabriel7 — zsh — 120×22</text>
+    <!-- Single handle -->
+    <text x="600" y="22" text-anchor="middle" fill="#71717a" class="mono" font-size="11.5">saulgabriel7</text>
 
-    <!-- Line 1: prompt + command -->
-    <text x="32" y="82" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15.5">
-      <tspan fill="#3fb950">saul@dev</tspan>
-      <tspan fill="#8b949e"> </tspan>
-      <tspan fill="#58a6ff">~</tspan>
-      <tspan fill="#8b949e"> % </tspan>
-      <tspan fill="#e6edf3" font-weight="600">whoami --verbose</tspan>
+    <!-- Left: prompt + identity -->
+    <text x="36" y="76" class="mono" font-size="13">
+      <tspan fill="#52525b">$</tspan>
+      <tspan fill="#a1a1aa"> whoami</tspan>
     </text>
+    <rect class="cursor" x="104" y="65" width="6" height="13" rx="1" fill="#52525b" />
 
-    <!-- Line 2: name output -->
-    <text x="32" y="126" fill="#f0f6fc" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="28" font-weight="700" letter-spacing="-0.5">Saul Gabriel</text>
+    <text x="36" y="122" fill="#fafafa" class="sans" font-size="36" font-weight="600" letter-spacing="-1">Saul Gabriel</text>
+    <text x="36" y="150" fill="#a1a1aa" class="mono" font-size="13.5">Junior Software Engineer  ·  Web, Mobile &amp; Desktop</text>
 
-    <!-- Line 3: role output -->
-    <text x="32" y="158" fill="#8b949e" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5">Software Developer @ Klubi · Web, Mobile &amp; Desktop · Brazil</text>
+    <!-- Right: hairline metadata (zero repetition) -->
+    <line x1="880" y1="68" x2="880" y2="152" stroke="#27272a" stroke-width="1" />
 
-    <!-- Line 4: idle prompt + cursor -->
-    <text x="32" y="194" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15">
-      <tspan fill="#3fb950">saul@dev</tspan>
-      <tspan fill="#8b949e"> </tspan>
-      <tspan fill="#58a6ff">~</tspan>
-      <tspan fill="#8b949e"> % </tspan>
-    </text>
-    <rect x="150" y="180" width="9" height="17" rx="1.5" fill="#58a6ff" />
+    <g class="mono" font-size="13">
+      <text x="908" y="102" fill="#52525b">company</text>
+      <text x="1008" y="102" fill="#e4e4e7">Klubi</text>
+
+      <text x="908" y="132" fill="#52525b">location</text>
+      <text x="1008" y="132" fill="#e4e4e7">São Paulo, SP</text>
+    </g>
   </g>
 
-  <!-- Outer border -->
-  <rect x="0.5" y="0.5" width="1199" height="219" rx="12" ry="12" fill="none" stroke="#30363d" stroke-width="1" />
+  <rect x="0.5" y="0.5" width="1199" height="183" rx="10" ry="10" fill="none" stroke="#27272a" stroke-width="1" />
 </svg>

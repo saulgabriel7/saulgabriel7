@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 588 166" width="588" height="166" role="img" aria-label="rig — Personal workspace and tool hub with instant search, command palette, and dual-theme UI. Astro, React 19, Tailwind v4, Motion">
+  <defs>
+    <style>
+      .mono { font-family: 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace; }
+      .sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="587" height="165" rx="10" ry="10" fill="#09090b" stroke="#27272a" stroke-width="1" />
+
+  <!-- Title + external arrow -->
+  <text x="28" y="44" fill="#fafafa" class="sans" font-size="19" font-weight="600" letter-spacing="-0.3">rig</text>
+  <g transform="translate(548, 31)" fill="none" stroke="#52525b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="1" y1="11" x2="11" y2="1" />
+    <polyline points="4,1 11,1 11,8" />
+  </g>
+
+  <!-- Description -->
+  <text x="28" y="75" fill="#a1a1aa" class="sans" font-size="14.5">Personal workspace and tool hub with instant search,</text>
+  <text x="28" y="96" fill="#a1a1aa" class="sans" font-size="14.5">command palette, and dual-theme UI.</text>
+
+  <!-- Monochrome shadcn badges -->
+  <g class="mono" font-size="11.5" font-weight="500">
+    <rect x="28" y="118" width="60" height="24" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1" />
+    <text x="58" y="134" text-anchor="middle" fill="#d4d4d8">Astro</text>
+
+    <rect x="96" y="118" width="80" height="24" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1" />
+    <text x="136" y="134" text-anchor="middle" fill="#d4d4d8">React 19</text>
+
+    <rect x="184" y="118" width="100" height="24" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1" />
+    <text x="234" y="134" text-anchor="middle" fill="#d4d4d8">Tailwind v4</text>
+
+    <rect x="292" y="118" width="68" height="24" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1" />
+    <text x="326" y="134" text-anchor="middle" fill="#d4d4d8">Motion</text>
+  </g>
+</svg>
