@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="Tech Stack">
+  <defs>
+    <clipPath id="stack-clip-light">
+      <rect x="0.5" y="0.5" width="1199" height="219" rx="14" ry="14" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#stack-clip-light)">
+    <rect width="1200" height="220" fill="#ffffff" />
+
+    <!-- Column dividers -->
+    <line x1="400" y1="24" x2="400" y2="196" stroke="#d5dfed" stroke-width="1" />
+    <line x1="800" y1="24" x2="800" y2="196" stroke="#d5dfed" stroke-width="1" />
+
+    <!-- Column 1: Frontend & Mobile -->
+    <g transform="translate(36, 36)">
+      <circle cx="5" cy="5" r="3.5" fill="#2563eb" />
+      <text x="18" y="9" fill="#1d4ed8" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="1.2">FRONTEND &amp; MOBILE</text>
+
+      <!-- Row 1 -->
+      <rect x="0" y="30" width="106" height="30" rx="7" fill="#f4f7fb" stroke="#d5dfed" stroke-width="1" />
+      <text x="53" y="49" text-anchor="middle" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="500">TypeScript</text>
+
+      <rect x="116" y="30" width="76" height="30" rx="7" fill="#f4f7fb" stroke="#d5dfed" stroke-width="1" />
+      <text x="154" y="49" text-anchor="middle" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="500">React</text>
+
+      <rect x="202" y="30" width="84" height="30" rx="7" fill="#f4f7fb" stroke="#d5dfed" stroke-width="1" />
+      <text x="244" y="49" text-anchor="middle" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="500">Next.js</text>
+
+      <!-- Row 2 -->
+      <rect x="0" y="70" width="74" height="30" rx="7" fill="#f4f7fb" stroke="#d5dfed" stroke-width="1" />
+      <text x="37" y="89" text-anchor="middle" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="500">Astro</text>
+
+      <rect x="84" y="70" width="118" height="30" rx="7" fill="#f4f7fb" stroke="#d5dfed" stroke-width="1" />
+      <text x="143" y="89" text-anchor="middle" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="500">React Native</text>
+
+      <rect x="212" y="70" width="74" height="30" rx="7" fill="#f4f7fb" stroke="#d5dfed" stroke-width="1" />
+      <text x="249" y="89" text-anchor="middle" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="500">Expo</text>
+
+      <!-- Row 3 -->
+      <rect x="0" y="110" width="116" height="30" rx="7" fill="#f4f7fb" stroke="#d5dfed" stroke-width="1" />
+      <text x="58" y="129" text-anchor="middle" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="500">Tailwind CSS</text>
+
+      <rect x="126" y="110" width="96" height="30" rx="7" fill="#f4f7fb" stroke="#d5dfed" stroke-width="1" />
+      <text x="174" y="129" text-anchor="middle" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="500">shadcn/ui</text>
+    </g>
+
+    <!-- Column 2: Backend & Data -->
+    <g transform="translate(436, 36)">
+      <circle cx="5" cy="5" r="3.5" fill="#2563eb" />
+      <text x="18" y="9" fill="#1d4ed8" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="1.2">BACKEND &amp; DATA</text>
+
+      <!-- Row 1 -->
+      <rect x="0" y="30" width="88" height="30" rx="7" fill="#f4f7fb" stroke="#d5dfed" stroke-width="1" />
+      <text x="44" y="49" text-anchor="middle" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="500">Node.js</text>
+
+      <rect x="98" y="30" width="66" height="30" rx="7" fill="#f4f7fb" stroke="#d5dfed" stroke-width="1" />
+      <text x="131" y="49" text-anchor="middle" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="500">Bun</text>
+
+      <rect x="174" y="30" width="112" height="30" rx="7" fill="#f4f7fb" stroke="#d5dfed" stroke-width="1" />
+      <text x="230" y="49" text-anchor="middle" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="500">PostgreSQL</text>
+
+      <!-- Row 2 -->
+      <rect x="0" y="70" width="98" height="30" rx="7" fill="#f4f7fb" stroke="#d5dfed" stroke-width="1" />
+      <text x="49" y="89" text-anchor="middle" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="500">Supabase</text>
+
+      <rect x="108" y="70" width="84" height="30" rx="7" fill="#f4f7fb" stroke="#d5dfed" stroke-width="1" />
+      <text x="150" y="89" text-anchor="middle" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="500">Prisma</text>
+
+      <rect x="202" y="70" width="84" height="30" rx="7" fill="#f4f7fb" stroke="#d5dfed" stroke-width="1" />
+      <text x="244" y="89" text-anchor="middle" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="500">Drizzle</text>
+
+      <!-- Row 3 -->
+      <rect x="0" y="110" width="76" height="30" rx="7" fill="#f4f7fb" stroke="#d5dfed" stroke-width="1" />
+      <text x="38" y="129" text-anchor="middle" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="500">Redis</text>
+
+      <rect x="86" y="110" width="70" height="30" rx="7" fill="#f4f7fb" stroke="#d5dfed" stroke-width="1" />
+      <text x="121" y="129" text-anchor="middle" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="500">Zod</text>
+    </g>
+
+    <!-- Column 3: Desktop & Infra -->
+    <g transform="translate(836, 36)">
+      <circle cx="5" cy="5" r="3.5" fill="#2563eb" />
+      <text x="18" y="9" fill="#1d4ed8" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="1.2">DESKTOP &amp; INFRA</text>
+
+      <!-- Row 1 -->
+      <rect x="0" y="30" width="92" height="30" rx="7" fill="#f4f7fb" stroke="#d5dfed" stroke-width="1" />
+      <text x="46" y="49" text-anchor="middle" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="500">Electron</text>
+
+      <rect x="102" y="30" width="84" height="30" rx="7" fill="#f4f7fb" stroke="#d5dfed" stroke-width="1" />
+      <text x="144" y="49" text-anchor="middle" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="500">Docker</text>
+
+      <rect x="196" y="30" width="84" height="30" rx="7" fill="#f4f7fb" stroke="#d5dfed" stroke-width="1" />
+      <text x="238" y="49" text-anchor="middle" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="500">Vercel</text>
+
+      <!-- Row 2 -->
+      <rect x="0" y="70" width="166" height="30" rx="7" fill="#f4f7fb" stroke="#d5dfed" stroke-width="1" />
+      <text x="83" y="89" text-anchor="middle" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="500">Cloudflare Workers</text>
+
+      <rect x="176" y="70" width="104" height="30" rx="7" fill="#f4f7fb" stroke="#d5dfed" stroke-width="1" />
+      <text x="228" y="89" text-anchor="middle" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="500">WebSockets</text>
+
+      <!-- Row 3 -->
+      <rect x="0" y="110" width="132" height="30" rx="7" fill="#f4f7fb" stroke="#d5dfed" stroke-width="1" />
+      <text x="66" y="129" text-anchor="middle" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="500">GitHub Actions</text>
+
+      <rect x="142" y="110" width="84" height="30" rx="7" fill="#f4f7fb" stroke="#d5dfed" stroke-width="1" />
+      <text x="184" y="129" text-anchor="middle" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="500">Stripe</text>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1199" height="219" rx="14" ry="14" fill="none" stroke="#d5dfed" stroke-width="1" />
+</svg>
